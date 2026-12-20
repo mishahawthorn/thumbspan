@@ -1,0 +1,8 @@
+The MIT license in LICENSE covers everything in this repository except
+Resources/words.txt.
+
+Resources/words.txt (the swipe-typing word list) is derived from FrequencyWords
+by Hermit Dave, built from the OpenSubtitles 2018 corpus, and is licensed under
+Creative Commons Attribution-ShareAlike 4.0 International:
+https://creativecommons.org/licenses/by-sa/4.0/
+The header of that file gives the attribution and lists the changes made.

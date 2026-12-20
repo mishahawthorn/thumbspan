@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="512" height="512" role="img" aria-label="Thumbspan icon">
+  <title>Thumbspan</title>
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a4d57"/>
+      <stop offset="1" stop-color="#1d1e23"/>
+    </linearGradient>
+    <linearGradient id="key" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b8e98"/>
+      <stop offset="1" stop-color="#6a6d77"/>
+    </linearGradient>
+    <linearGradient id="trail" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#64d2ff"/>
+      <stop offset="1" stop-color="#0a84ff"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <rect x="99" y="117" width="826" height="826" rx="186" fill="#000000" fill-opacity="0.018"/>
+    <rect x="97" y="115" width="830" height="830" rx="188" fill="#000000" fill-opacity="0.018"/>
+    <rect x="95" y="113" width="834" height="834" rx="190" fill="#000000" fill-opacity="0.018"/>
+    <rect x="93" y="111" width="838" height="838" rx="192" fill="#000000" fill-opacity="0.018"/>
+    <rect x="91" y="109" width="842" height="842" rx="194" fill="#000000" fill-opacity="0.018"/>
+    <rect x="89" y="107" width="846" height="846" rx="196" fill="#000000" fill-opacity="0.018"/>
+    <rect x="87" y="105" width="850" height="850" rx="198" fill="#000000" fill-opacity="0.018"/>
+    <rect x="85" y="103" width="854" height="854" rx="200" fill="#000000" fill-opacity="0.018"/>
+    <rect x="83" y="101" width="858" height="858" rx="202" fill="#000000" fill-opacity="0.018"/>
+    <rect x="81" y="99" width="862" height="862" rx="204" fill="#000000" fill-opacity="0.018"/>
+    <rect x="79" y="97" width="866" height="866" rx="206" fill="#000000" fill-opacity="0.018"/>
+    <rect x="77" y="95" width="870" height="870" rx="208" fill="#000000" fill-opacity="0.018"/>
+    <rect x="75" y="93" width="874" height="874" rx="210" fill="#000000" fill-opacity="0.018"/>
+    <rect x="73" y="91" width="878" height="878" rx="212" fill="#000000" fill-opacity="0.018"/>
+    <rect x="71" y="89" width="882" height="882" rx="214" fill="#000000" fill-opacity="0.018"/>
+    <rect x="69" y="87" width="886" height="886" rx="216" fill="#000000" fill-opacity="0.018"/>
+    <rect x="67" y="85" width="890" height="890" rx="218" fill="#000000" fill-opacity="0.018"/>
+    <rect x="65" y="83" width="894" height="894" rx="220" fill="#000000" fill-opacity="0.018"/>
+    <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#body)"/>
+    <rect x="101.5" y="101.5" width="821" height="821" rx="183.5" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="3"/>
+  </g>
+  <g fill="url(#key)">
+      <rect x="168" y="320" width="84" height="84" rx="18"/>
+      <rect x="268" y="320" width="84" height="84" rx="18"/>
+      <rect x="368" y="320" width="84" height="84" rx="18"/>
+      <rect x="168" y="420" width="84" height="84" rx="18"/>
+      <rect x="268" y="420" width="84" height="84" rx="18"/>
+      <rect x="368" y="420" width="84" height="84" rx="18"/>
+      <rect x="168" y="520" width="84" height="84" rx="18"/>
+      <rect x="268" y="520" width="84" height="84" rx="18"/>
+      <rect x="368" y="520" width="84" height="84" rx="18"/>
+      <rect x="572" y="320" width="84" height="84" rx="18"/>
+      <rect x="672" y="320" width="84" height="84" rx="18"/>
+      <rect x="772" y="320" width="84" height="84" rx="18"/>
+      <rect x="572" y="420" width="84" height="84" rx="18"/>
+      <rect x="672" y="420" width="84" height="84" rx="18"/>
+      <rect x="772" y="420" width="84" height="84" rx="18"/>
+      <rect x="572" y="520" width="84" height="84" rx="18"/>
+      <rect x="672" y="520" width="84" height="84" rx="18"/>
+      <rect x="772" y="520" width="84" height="84" rx="18"/>
+      <rect x="168" y="620" width="284" height="84" rx="18"/>
+      <rect x="572" y="620" width="284" height="84" rx="18"/>
+  </g>
+  <path d="M 614 362 C 700 372, 792 400, 814 462 C 834 520, 700 536, 656 562 C 628 580, 700 620, 772 630"
+        fill="none" stroke="url(#trail)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="772" cy="630" r="30" fill="#ffffff"/>
+  <circle cx="772" cy="630" r="17" fill="#0a84ff"/>
+</svg>
